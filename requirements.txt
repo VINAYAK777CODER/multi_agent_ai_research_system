@@ -1,0 +1,17 @@
+# LangChain & LangGraph
+langchain-google-genai
+langchain-core
+langgraph
+langgraph-prebuilt
+
+# Tools
+tavily-python
+beautifulsoup4
+requests
+
+# Environment
+python-dotenv
+
+# Utilities
+httpx
+pydantic

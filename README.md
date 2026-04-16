@@ -1,0 +1,1 @@
+uv add langchain-google-genai langchain-core langgraph langgraph-prebuilt tavily-python beautifulsoup4 requests python-dotenv httpx pydantic
